@@ -32,7 +32,13 @@ public abstract class Usuario {
     	this.endereco.setEndereco(endereco.getEndereco());
     	return true;
     }
-
+    
     public abstract void cadastrar();
     public abstract void excluirConta();
+
+	@Override
+	public String toString() {
+		return "id = " + id + "| nome = " + nome + "";
+	}   
+    
 }

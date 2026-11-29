@@ -9,7 +9,7 @@ public class BancoBarato implements PagamentoOnline {
 	@Override
 	public boolean pagar(Double valor) {
 		double total = valor +(valor*taxaServico);
-        System.out.println("Pagando via Banco Barato com taxa de " + (taxaServico * 100) + "%. Total: " + total);
+        System.out.println("Total: " + String.format("%.2f", total));
 		return true;
 	}
 

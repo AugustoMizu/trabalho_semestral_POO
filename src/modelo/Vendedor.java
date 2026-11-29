@@ -42,15 +42,9 @@ public class Vendedor extends Usuario {
 		estoques.clear();
 		System.out.println("Conta excluida com sucesso!");
 	}
-// ALTERADO: Já esxiste na usuario
-	//public void alterarEndereco(String novoEndereco) {
-	//	this.endereco = novoEndereco;
-	//	System.out.println("Endereco alterado com sucesso!");
-	//}
 
 	public void adicionarEstoque(Estoque estoque) {
-		estoques.add(estoque);
-		System.out.println("Estoque adicionado com sucesso!");
+		estoques.add(estoque);		
 	}
 
 	public void excluirEstoque(Estoque estoque) {

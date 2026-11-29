@@ -51,9 +51,7 @@ public class Comprador extends Usuario {
 
     }
 
-    // ALTERADO - Victoria
-    // Motivo: Estoque não tem getQuantidade(), o getter se chama getQtd()
-    // Também passou a rejeitar qtd <= 0, que antes entrava e reduzia/cobrava valor errado.
+    // reduz quanditade do esqueto do produto e somar o valor em totalPagar
     public boolean adicionarCarrinho(Estoque estoque, int qtd) {
         if (qtd > 0 && qtd <= estoque.getQtd()) {
             estoque.reduzirEstoque(qtd);
@@ -66,10 +64,7 @@ public class Comprador extends Usuario {
     }
 
 
-    // ALTERADO
-    //pagamento == null dava NullPointerException; (2) "Pagamento realizado!"
-    // era impresso antes de chamar pagar(), mesmo se falhasse; (3) totalPagar não era
-    // zerado, então um segundo pagamento cobrava tudo de novo.
+    // simula um pagamento do valor acumalado em totalPagar mais a taxa do banco escolhido
     public boolean pagarCarrinho() {
         if (totalPagar <= 0) {
             System.out.println("Não há valor à pagar! Adicione algo ao carrinho");

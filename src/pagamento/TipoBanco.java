@@ -33,7 +33,7 @@ public enum TipoBanco implements PagamentoOnline {
     @Override
     public boolean pagar(Double valor) {
         double total = valor + (valor * this.taxaServico);
-        System.out.println("Pagando via '" + this.nome + "' com taxa de " + (this.taxaServico * 100) + "%. Total: " + total);
+        System.out.println("   Pagando via '" + this.nome + "' com taxa de " + (this.taxaServico * 100) + "%. Total: " + String.format("%.2f", total));
         return true;
     }
     
